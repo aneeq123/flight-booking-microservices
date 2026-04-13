@@ -1,0 +1,32 @@
+# Maven build output
+target/
+*.jar
+*.war
+*.class
+
+# Maven wrapper jar
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE files - Eclipse
+.classpath
+.project
+.factorypath
+.settings/
+.springBeans
+.sts4-cache
+
+# IDE files - IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# IDE files - VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Spring Boot
+HELP.md
